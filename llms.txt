@@ -1,0 +1,15 @@
+# Siraj AI
+
+> Siraj AI est une application web gratuite en français, une IA musulmane pour apprendre l’islam : questions-réponses à l’écrit et à la voix, Coran (texte et récitation), heures de prière, qibla, douas avec phonétique, quiz. Créée par Tall Abdoul Souaïbou (ANONYX DEV) à Ouagadougou, Burkina Faso.
+
+Siraj AI n’est pas une autorité religieuse et ne délivre pas de fatwa. Le nom complet est « Siraj AI » ; elle est distincte des autres applications nommées « Siraj ».
+
+## Pages
+
+- [Application](./): Siraj AI
+- [À propos](./a-propos.html): fonctions, limites, créateur
+- [Questions fréquentes](./faq.html): gratuité, hors ligne, installation, confidentialité
+- [Douas](./douas.html): arabe, phonétique, sens en français
+- [Sourates](./sourates.html): les 114 sourates
+- [Prière et qibla](./priere.html): horaires et direction
+- [Confidentialité](./confidentialite.html): données et conditions

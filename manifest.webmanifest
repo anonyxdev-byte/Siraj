@@ -1,0 +1,67 @@
+{
+ "id": "./",
+ "name": "Siraj AI – L’IA musulmane",
+ "short_name": "Siraj AI",
+ "description": "Siraj AI, l’IA musulmane en français : pose tes questions sur l’islam, écoute et lis le Coran, consulte les heures de prière, la qibla et les douas avec phonétique. Gratuit, installable, sans compte.",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#efefef",
+ "categories": [
+  "education",
+  "lifestyle",
+  "books"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Coran",
+   "url": "./?p=coran",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Heures de prière",
+   "url": "./?p=prayer",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Douas",
+   "url": "./?p=duas",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}
